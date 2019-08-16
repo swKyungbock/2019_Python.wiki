@@ -6,6 +6,8 @@
 ***
 ## Python 관련 자료<br>
 1. Python 설치하기 : [https://www.python.org/](https://www.python.org/)
+2. Python 표준 라이브러리 : [https://docs.python.org/3/library/index.html](https://docs.python.org/3/library/index.html)
+3. Turtle 모듈 표준 라이브러리 : [https://docs.python.org/3/library/turtle.html](https://docs.python.org/3/library/turtle.html)
 
 ***
 
