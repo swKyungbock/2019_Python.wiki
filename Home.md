@@ -1,7 +1,7 @@
 ### Welcome to the 2019 Python!
 
 ## [수업목차]
-[[2] 거북이 그래픽 모듈의 다양한 메소드](https://github.com/swKyungbock/2019_Python/wiki/2.-%EA%B1%B0%EB%B6%81%EC%9D%B4-%EB%AA%A8%EB%93%88%EC%9D%98-%EB%8B%A4%EC%96%91%ED%95%9C-%EB%A9%94%EC%86%8C%EB%93%9C)<br>
+[[2] 거북이 그래픽 모듈의 다양한 메소드 : 8월 4주](https://github.com/swKyungbock/2019_Python/wiki/2.-%EA%B1%B0%EB%B6%81%EC%9D%B4-%EB%AA%A8%EB%93%88%EC%9D%98-%EB%8B%A4%EC%96%91%ED%95%9C-%EB%A9%94%EC%86%8C%EB%93%9C)<br>
 [[1] Python 시작하기 : 8월 3주](https://github.com/swKyungbock/2019_Python/wiki/1.-Python-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)<br><br>
 
 
