@@ -1,8 +1,8 @@
 ### Welcome to the 2019 Python!
 
 ## [수업목차]
-[[1] Python 시작하기 : 8월 3주](https://github.com/swKyungbock/2019_Python/wiki/1.-Python-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)<br>
-[[2] 거북이 모듈의 다양한 메소드 : 8월 4주]<br>
+[[1] Python 시작하기 : 8월 3주](https://github.com/swKyungbock/2019_Python/wiki/1.-Python-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)<br><br>
+[2] 거북이 모듈의 다양한 메소드 : 8월 4주<br>
 
 ***
 ## Python 관련 자료<br>
