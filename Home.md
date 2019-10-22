@@ -1,7 +1,7 @@
 ### Welcome to the 2019 Python!
 
 ## [수업목차]
-[7] 스파이럴그리기 & 데이터 묶어서 표현하기(list) : 10월 4주 <br>
+[[7] 스파이럴그리기 & 데이터 묶어서 표현하기(list) : 10월 4주](https://github.com/swKyungbock/2019_Python/wiki/7.-스파이럴그리기-&-데이터-묶어서-표현하기(list)) <br>
 [[6] 반복해서 수행하기(for) : 10월 3주](https://github.com/swKyungbock/2019_Python/wiki/6.-%EB%B0%98%EB%B3%B5%ED%95%B4%EC%84%9C-%EC%88%98%ED%96%89%ED%95%98%EA%B8%B0(for)) <br>
 [[5] 반복해서 수행하기 : 9월 4주](https://github.com/swKyungbock/2019_Python/wiki/5.-%EB%B0%98%EB%B3%B5%ED%95%B4%EC%84%9C-%EC%88%98%ED%96%89%ED%95%98%EA%B8%B0) <br>
 [[4] 거북이 모듈 사용자로부터 입력받기 : 9월 3주](https://github.com/swKyungbock/2019_Python/wiki/4.-%EA%B1%B0%EB%B6%81%EC%9D%B4-%EB%AA%A8%EB%93%88-%EC%82%AC%EC%9A%A9%EC%9E%90%EB%A1%9C%EB%B6%80%ED%84%B0-%EC%9E%85%EB%A0%A5%EB%B0%9B%EA%B8%B0) <br>
