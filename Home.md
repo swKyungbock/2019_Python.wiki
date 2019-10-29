@@ -1,7 +1,7 @@
 ### Welcome to the 2019 Python!
 
 ## [수업목차]
-[8] 랜덤으로 수행하기 : 10월 5주 <br>
+[[8] 랜덤으로 수행하기 : 10월 5주](https://github.com/swKyungbock/2019_Python/wiki/8.-%EB%9E%9C%EB%8D%A4%EC%9C%BC%EB%A1%9C-%EC%88%98%ED%96%89%ED%95%98%EA%B8%B0) <br>
 [[7] 스파이럴그리기 & 데이터 묶어서 표현하기(list) : 10월 4주](https://github.com/swKyungbock/2019_Python/wiki/7.-스파이럴그리기-&-데이터-묶어서-표현하기(list)) <br>
 [[6] 반복해서 수행하기(for) : 10월 3주](https://github.com/swKyungbock/2019_Python/wiki/6.-%EB%B0%98%EB%B3%B5%ED%95%B4%EC%84%9C-%EC%88%98%ED%96%89%ED%95%98%EA%B8%B0(for)) <br>
 [[5] 반복해서 수행하기 : 9월 4주](https://github.com/swKyungbock/2019_Python/wiki/5.-%EB%B0%98%EB%B3%B5%ED%95%B4%EC%84%9C-%EC%88%98%ED%96%89%ED%95%98%EA%B8%B0) <br>
