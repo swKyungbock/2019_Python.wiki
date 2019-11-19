@@ -1,7 +1,7 @@
 ### Welcome to the 2019 Python!
 
 ## [수업목차]
-[[11] 랜덤 모듈을 활용한 프로젝트 제작 : 11월 3,4주](https://github.com/swKyungbock/2019_Python/blob/master/11_%EB%9E%9C%EB%8D%A4%EB%AA%A8%EB%93%88%EC%9D%84%ED%99%9C%EC%9A%A9%ED%95%9C%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%A0%9C%EC%9E%91.pdf)<br>
+[[11] 랜덤 모듈을 활용한 프로젝트 제작 : 11월 3,4주](https://github.com/swKyungbock/2019_Python/wiki/11.-%EB%9E%9C%EB%8D%A4%EB%AA%A8%EB%93%88%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)<br>
 [[10] 도트 그림 그리기 : 11월 2,3주](https://github.com/swKyungbock/2019_Python/wiki/10.%EB%8F%84%ED%8A%B8%EA%B7%B8%EB%A6%BC%EA%B7%B8%EB%A6%AC%EA%B8%B0) <br>
 [[9] 사용자 정의 함수 활용하기 : 11월 1주](https://github.com/swKyungbock/2019_Python/wiki/9.-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EC%9D%98-%ED%95%A8%EC%88%98-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)<br>
 [[8] 랜덤으로 수행하기 : 10월 5주](https://github.com/swKyungbock/2019_Python/wiki/8.-%EB%9E%9C%EB%8D%A4%EC%9C%BC%EB%A1%9C-%EC%88%98%ED%96%89%ED%95%98%EA%B8%B0) <br>
