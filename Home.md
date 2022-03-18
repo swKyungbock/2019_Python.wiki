@@ -11,7 +11,7 @@
 [[4] 거북이 모듈 사용자로부터 입력받기 : 9월 3주](https://github.com/swKyungbock/2019_Python/wiki/4.-%EA%B1%B0%EB%B6%81%EC%9D%B4-%EB%AA%A8%EB%93%88-%EC%82%AC%EC%9A%A9%EC%9E%90%EB%A1%9C%EB%B6%80%ED%84%B0-%EC%9E%85%EB%A0%A5%EB%B0%9B%EA%B8%B0) <br>
 [[3] 사용자로부터 데이터 입력받기 : 9월 1주](https://github.com/swKyungbock/2019_Python/wiki/3.--%EC%82%AC%EC%9A%A9%EC%9E%90%EB%A1%9C%EB%B6%80%ED%84%B0-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9E%85%EB%A0%A5%EB%B0%9B%EA%B8%B0)<br>
 [[2] 거북이 그래픽 모듈의 다양한 메소드 : 8월 4주](https://github.com/swKyungbock/2019_Python/wiki/2.-%EA%B1%B0%EB%B6%81%EC%9D%B4-%EB%AA%A8%EB%93%88%EC%9D%98-%EB%8B%A4%EC%96%91%ED%95%9C-%EB%A9%94%EC%86%8C%EB%93%9C)<br>
-[[1] Python 시작하기 : 8월 3주](https://github.com/swKyungbock/2019_Python/wiki/1.-Python-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)<br><br>
+[[1] Python 시작하기 : 8월 3주](https://github.com/swKyungbock/2019_Python/wiki/01.-Python-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)<br><br>
 
 
 ***
